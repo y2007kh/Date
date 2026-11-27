@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff3f7"><title>عملية فشار 🍿</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<main class="shell">
+  <div class="topline"><span>🍿 عملية فشار</span><span class="tiny">دعوة رسمية جدًا</span></div>
+  <section class="screen active" id="welcome">
+    <div class="hero-icon">🎬</div><p class="eyebrow">إلى صاحبة الدعوة</p>
+    <h1>عندك دعوة<br><em>مهمة جدًا...</em></h1>
+    <p class="lead">في فيلم مستنينا، وفشار مستني يتاكل، وشخص مستني موافقتك.</p>
+    <div class="actions"><button class="btn primary" id="yesBtn">موافقة طبعًا ❤️</button><button class="btn no" id="noBtn">لأ 🙄</button></div>
+    <p class="quip" id="quip" aria-live="polite">ملحوظة: الدعوة تشمل الفشار والضحك وسوء اختيار الفيلم أحيانًا.</p>
+  </section>
+
+  <section class="screen" id="schedule">
+    <div class="step">01 / 04</div><div class="hero-icon small">🗓️</div>
+    <h2>نظبط المعاد؟</h2><p class="lead">اختاري يوم مناسب، وبعدها اختاري الساعة.</p>
+    <label class="field-label" for="dateInput">اليوم</label><input id="dateInput" type="date">
+    <p class="hint" id="dateHint">الأيام اللي عندي فيها ارتباطات مش هتكون متاحة 🌚</p>
+    <label class="field-label" for="timeInput">الساعة (من 8 صباحًا لحد 8 مساءً)</label>
+    <input id="timeInput" type="time" min="08:00" max="20:00" step="1800">
+    <p class="hint" id="timeHint">اختاري أي وقت يناسبك في الفترة دي 🌷</p>
+    <div class="actions"><button class="btn primary" id="toMovie" disabled>نكمل الحجز</button></div>
+  </section>
+
+  <section class="screen" id="movie">
+    <div class="step">02 / 04</div><div class="hero-icon small">🎞️</div>
+    <h2>الفيلم على اختيارك</h2><p class="lead">اختاري نوع المغامرة السينمائية.</p>
+    <div class="movie-grid">
+      <button class="movie-card" data-movie="كوميدي"><span>😂</span><b>كوميدي</b><small>نضحك وننسى الوقت</small></button>
+      <button class="movie-card" data-movie="رومانسي"><span>💗</span><b>رومانسي</b><small>اختيار متوقع جدًا 🌚</small></button>
+      <button class="movie-card" data-movie="أكشن"><span>💥</span><b>أكشن</b><small>توتر بدل التوتر</small></button>
+      <button class="movie-card" data-movie="رعب"><span>👻</span><b>رعب</b><small>ممنوع التمسك فيا من الخضة</small></button>
+    </div>
+    <div class="actions"><button class="btn primary" id="toPopcorn" disabled>اختاري الفشار</button></div>
+  </section>
+
+  <section class="screen" id="popcorn">
+    <div class="step">03 / 04</div><div class="hero-icon small">🍿</div>
+    <h2>الفشار من اختصاصك</h2><p class="lead">اختاري الطعم اللي هيكسب الجولة.</p>
+    <div class="flavors">
+      <button class="flavor" data-flavor="كراميل">🍯<b>كراميل</b></button>
+      <button class="flavor" data-flavor="ملح">🧂<b>ملح</b></button>
+      <button class="flavor" data-flavor="جبنة">🧀<b>جبنة</b></button>
+      <button class="flavor" data-flavor="ميكس">🍿<b>ميكس</b></button>
+    </div>
+    <div class="actions"><button class="btn primary" id="toWish" disabled>في طلبات تانية؟</button></div>
+  </section>
+
+  <section class="screen" id="wish">
+    <div class="step">04 / 04</div><div class="hero-icon small">✨</div>
+    <h2>طلب خارج جدول الفشار</h2><p class="lead">بعد الفيلم والفشار، إيه حاجة نفسك نعملها سوا؟</p>
+    <textarea id="wishInput" maxlength="400" placeholder="اكتبي اقتراحك هنا..."></textarea>
+    <p class="hint">أي اقتراح مقبول... تقريبًا 😂</p>
+    <div class="actions"><button class="btn primary" id="finishBtn">اعتماد الحجز 🎟️</button></div>
+  </section>
+
+  <section class="screen" id="ticket">
+    <div class="confetti">✦ ✧ ✦</div><div class="hero-icon">🎟️</div>
+    <p class="eyebrow">تم اعتماد الدعوة بنجاح</p><h2>تذكرة صاحبة الفشار</h2>
+    <div class="ticket">
+      <div class="ticket-head"><span>POP CORN CLUB</span><span>№ 001</span></div>
+      <div class="ticket-main"><strong id="ticketMovie">—</strong><p id="ticketDate">—</p><p id="ticketFlavor">—</p></div>
+      <div class="ticket-foot">ممنوع اصطحاب أي شخص غير صاحبة الدعوة 😂🤍</div>
+    </div>
+    <p class="lead" id="ticketWish"></p><p class="save-status" id="saveStatus">جاري حفظ اختياراتك...</p>
+    <button class="btn secondary" id="againBtn">أراجع اختياراتي</button>
+  </section>
+  <footer>صُنعت بعناية فائقة وبكمية فشار غير محدودة نظريًا 🤍</footer>
+</main>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
