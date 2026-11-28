@@ -21,9 +21,9 @@
 
   <section class="screen" id="schedule">
     <div class="step">01 / 04</div><div class="hero-icon small">🗓️</div>
-    <h2>نظبط المعاد؟</h2><p class="lead">هتحددي يوم عش.</p>
+    <h2>هننزل امتا؟</h2><p class="lead">حددي اليوم والوقت اهو هسيبهالك مفتوحه عشان مش يبقا ليكي عذر .</p>
     <label class="field-label" for="dateInput">اليوم</label><input id="dateInput" type="date">
-    <p class="hint" id="dateHint">الأيام اللي عندي فيها ارتباطات مش هتكون متاحة 🌚</p>
+    <p class="hint" id="dateHint"> مفيش اعذار مقبوله يادكتوره 🌚</p>
     <label class="field-label" for="timeInput">الساعة (من 8 صباحًا لحد 8 مساءً)</label>
     <input id="timeInput" type="time" min="08:00" max="20:00" step="1800">
     <p class="hint" id="timeHint">اختاري أي وقت يناسبك في الفترة دي 🌷</p>
@@ -32,14 +32,14 @@
 
   <section class="screen" id="movie">
     <div class="step">02 / 04</div><div class="hero-icon small">🎞️</div>
-    <h2>الفيلم على اختيارك</h2><p class="lead">اختاري نوع المغامرة السينمائية.</p>
+    <h2>نوعك ف الافلام ايه  </h2><p class="lead">كان نفسي اخيرك وبتاع بس احنا في مصر مفيش حاجه عدله .</p>
     <div class="movie-grid">
-      <button class="movie-card" data-movie="كوميدي"><span>😂</span><b>كوميدي</b><small>نضحك وننسى الوقت</small></button>
-      <button class="movie-card" data-movie="رومانسي"><span>💗</span><b>رومانسي</b><small>اختيار متوقع جدًا 🌚</small></button>
-      <button class="movie-card" data-movie="أكشن"><span>💥</span><b>أكشن</b><small>توتر بدل التوتر</small></button>
-      <button class="movie-card" data-movie="رعب"><span>👻</span><b>رعب</b><small>ممنوع التمسك فيا من الخضة</small></button>
+      <button class="movie-card" data-movie="كوميدي"><span>😂</span><b>كوميدي</b><small>لو عاوزه تضحكي ف انا خبتي هتموتكًـ من الضحككـ</small></button>
+      <button class="movie-card" data-movie="رومانسي"><span>💗</span><b>رومانسي</b><small> حجات قليله الادب دي </small></button>
+      <button class="movie-card" data-movie="أكشن"><span>💥</span><b>أكشن</b><small>  معروف ان 1+1=عركة </small></button>
+      <button class="movie-card" data-movie="رعب"><span>👻</span><b>رعب</b><small> رعب اي تاني حرام عليكي مش كفايا حياتنا</small></button>
     </div>
-    <div class="actions"><button class="btn primary" id="toPopcorn" disabled>اختاري الفشار</button></div>
+    <div class="actions"><button class="btn primary" id="towish" disabled>في حاجه لسا</button></div>
   </section>
 
   <section class="screen" id="popcorn">
@@ -51,29 +51,29 @@
       <button class="flavor" data-flavor="جبنة">🧀<b>جبنة</b></button>
       <button class="flavor" data-flavor="ميكس">🍿<b>ميكس</b></button>
     </div>
-    <div class="actions"><button class="btn primary" id="toWish" disabled>في طلبات تانية؟</button></div>
+    <div class="actions"><button class="btn primary" id="toWish" disabled>ي طلبات تانية؟</button></div>
   </section>
 
   <section class="screen" id="wish">
     <div class="step">04 / 04</div><div class="hero-icon small">✨</div>
-    <h2>طلب خارج جدول الفشار</h2><p class="lead">بعد الفيلم والفشار، إيه حاجة نفسك نعملها سوا؟</p>
-    <textarea id="wishInput" maxlength="400" placeholder="اكتبي اقتراحك هنا..."></textarea>
-    <p class="hint">أي اقتراح مقبول... تقريبًا 😂</p>
+    <h2>يلا بينا نعيش أحلامنا </h2><p class="lead">اكتبي هنا حاجه واحده نفسك نعملها سوا او نفسك حد يعملهالك ؟</p>
+    <textarea id="wishInput" maxlength="400" placeholder="اكتبي هنا..."></textarea>
+    <p class="hint">هنحقق المستحيلات... تقريبًا 😂</p>
     <div class="actions"><button class="btn primary" id="finishBtn">اعتماد الحجز 🎟️</button></div>
   </section>
 
   <section class="screen" id="ticket">
     <div class="confetti">✦ ✧ ✦</div><div class="hero-icon">🎟️</div>
-    <p class="eyebrow">تم اعتماد الدعوة بنجاح</p><h2>تذكرة صاحبة الفشار</h2>
+    <p class="eyebrow">تم اعتماد الديت بنجاح</p><h2> سموكة</h2>
     <div class="ticket">
       <div class="ticket-head"><span>POP CORN CLUB</span><span>№ 001</span></div>
       <div class="ticket-main"><strong id="ticketMovie">—</strong><p id="ticketDate">—</p><p id="ticketFlavor">—</p></div>
-      <div class="ticket-foot">ممنوع اصطحاب أي شخص غير صاحبة الدعوة 😂🤍</div>
+      <div class="ticket-foot">ممنوع اصطحاب أي اسلحه بيولوجيه زي عينيكي او العبايه السمرا </div>
     </div>
     <p class="lead" id="ticketWish"></p><p class="save-status" id="saveStatus">جاري حفظ اختياراتك...</p>
     <button class="btn secondary" id="againBtn">أراجع اختياراتي</button>
   </section>
-  <footer>صُنعت بعناية فائقة وبكمية فشار غير محدودة نظريًا 🤍</footer>
+  <footer>صُنعت بعناية فائقة وبكمية فشار غير محدودة فسيولوجياً 🤍</footer>
 </main>
 <script src="config.js"></script><script src="app.js"></script>
 </body></html>
